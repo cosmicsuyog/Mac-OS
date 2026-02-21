@@ -1,0 +1,126 @@
+/**
+ * @file: suyog.profile.ts
+ * @author: Suyog Markad
+ * @summary: Full-Stack Developer | Problem Solver | Clean Code Advocate
+ */
+
+// --------------------------------------------------
+// 1. CORE SKILLS & STACK
+// --------------------------------------------------
+
+const TECH_STACK = {
+  frontend: [
+    "React.js",      // 85%
+    "Next.js",       // 80%
+    "TailwindCSS",   // 90%
+    "JavaScript",    // 90%
+    "HTML/CSS",      // 95%
+  ],
+  backend: [
+    "Node.js",       // 80%
+    "Express.js",    // 85%
+    "MongoDB",       // 80%
+    "MySQL",         // 75%
+  ],
+  tools: [
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Linux",
+    "Postman",
+  ],
+};
+
+// --------------------------------------------------
+// 2. EXPERIENCE & PROJECT HISTORY
+// --------------------------------------------------
+
+class DeveloperJourney {
+
+  /**
+   * CURRENT FOCUS
+   * @period 2024 - Present
+   */
+  public async FullStack_Growth(): Promise<string> {
+
+    const focus = "Building Scalable Full-Stack Applications";
+
+    const improvements = [
+      "Improved API response handling",
+      "Implemented optimized state management in React",
+      "Focused on clean architecture & reusable components",
+    ];
+
+    const mindset = "100DaysOfCode - Consistency Over Motivation";
+
+    return `${focus} | ${mindset}`;
+  }
+
+  /**
+   * MAJOR PROJECTS
+   */
+  public Siddheshwar_Clinic_System(): object {
+
+    const tech = ["Python", "Tkinter", "MySQL", "PyMySQL"];
+
+    const highlights = [
+      "Designed complete patient management system",
+      "Appointment booking module",
+      "Database integration with phpMyAdmin",
+      "Login authentication system",
+    ];
+
+    return { tech, highlights };
+  }
+
+  public Web_Development_Projects(): object {
+
+    const stack = ["React", "Node.js", "MongoDB"];
+
+    const achievements = [
+      "Built REST APIs",
+      "Implemented authentication system",
+      "Integrated third-party APIs",
+      "Optimized performance using lazy loading",
+    ];
+
+    return { stack, achievements };
+  }
+}
+
+// --------------------------------------------------
+// 3. ACHIEVEMENTS
+// --------------------------------------------------
+
+interface Achievement {
+  title: string;
+  year: number;
+  description: string;
+}
+
+const achievements: Achievement[] = [
+  {
+    title: "100DaysOfCode Challenge",
+    year: 2026,
+    description: "Focused on writing cleaner and maintainable code daily.",
+  },
+  {
+    title: "Open Source Contributions",
+    year: 2025,
+    description: "Actively contributing and learning from production-level repositories.",
+  },
+];
+
+// --------------------------------------------------
+// 4. EDUCATION
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+  ["Savitribai Phule Pune University", "B.E. Computer Science & Engineering"],
+]);
+
+// --------------------------------------------------
+// 5. STATUS
+// --------------------------------------------------
+
+export default new DeveloperJourney();
